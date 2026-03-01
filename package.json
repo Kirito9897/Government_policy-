@@ -1,0 +1,37 @@
+{
+  "name": "vikas-setu-2026",
+  "version": "1.0.0",
+  "description": "Award-winning Government Policy Hub with 3D Interactive Interface",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "export": "next build && next export"
+  },
+  "dependencies": {
+    "next": "^14.0.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "three": "^r128",
+    "@react-three/fiber": "^8.14.0",
+    "@react-three/drei": "^9.92.0",
+    "@react-three/postprocessing": "^2.11.0",
+    "gsap": "^3.12.2",
+    "lucide-react": "^0.292.0",
+    "framer-motion": "^10.16.0",
+    "axios": "^1.6.0",
+    "zustand": "^4.4.0",
+    "postprocessing": "^6.28.0",
+    "glsl-noise": "^0.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.0",
+    "@types/react": "^18.2.0",
+    "@types/node": "^20.10.0",
+    "tailwindcss": "^3.3.0",
+    "postcss": "^8.4.0",
+    "autoprefixer": "^10.4.0"
+  }
+}
